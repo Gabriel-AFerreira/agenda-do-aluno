@@ -201,7 +201,7 @@ function Alunos() {
                 {grupo.map((aluno, index) => (
                   <div
                     key={index}
-                    className="flex bg-[#323558] rounded-2xl mb-5 p-5 h-[160px]"
+                    className="flex bg-[#323558] rounded-2xl mb-5 p-5 h-40"
                   >
                     <img
                       src={aluno.myimg}
