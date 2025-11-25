@@ -26,15 +26,15 @@ export function Inicio() {
       </div>
 
       <main className="flex-1 flex flex-col items-center justify-center w-full max-w-xs gap-8 mt-10">
-        <div className="w-full flex justify-center">
+        <div className="w-full fixed right-0 top-50 flex justify-end">
           <img 
             src={imgLivros} 
             alt="Estudante segurando livros" 
-            className="w-full max-w-[280px] h-auto" 
+            className="w-full max-w-[360px] sm:max-w-[420px] h-auto" 
           />
         </div>
 
-        <h1 className="text-3xl font-black text-white uppercase tracking-wide text-center leading-tight">
+        <h1 className="text-3xl font-black mt-100 text-white uppercase tracking-wide text-center leading-tight">
           Agenda do<br />Aluno
         </h1>
 
